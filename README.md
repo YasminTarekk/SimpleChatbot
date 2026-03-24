@@ -99,7 +99,3 @@ http://127.0.0.1:5000/
 * torch
 * Python 3.8+
 
----
-
-Do you want me to do that too?
-```
